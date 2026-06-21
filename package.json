@@ -1,0 +1,41 @@
+{
+  "name": "shiftnet",
+  "version": "1.0.0",
+  "description": "ShiftNet — Gestion des horaires et des employés",
+  "main": "main.js",
+  "author": "Richard Julien Léveillée",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.3.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "ca.shiftnet.app",
+    "productName": "ShiftNet",
+    "copyright": "Copyright © 2026 Richard Julien Léveillée",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico",
+      "publisherName": "Richard Julien Léveillée"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "ShiftNet",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "runAfterFinish": true,
+      "warningsAsErrors": false
+    }
+  }
+}
